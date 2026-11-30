@@ -1,0 +1,48 @@
+:Product: Forecast Discussion
+:Issued: 2026 Nov 30 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at very low levels. Only minor changes were observed
+in the three spotted active regions on the visible disk. No
+Earth-directed CMEs were observed in available coronagraph imagery.
+
+.Forecast...
+Solar activity is expected to be very low with a chance for C-flare
+activity on 30 Nov - 02 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 3,690 pfu. The greater than 10 MeV proton flux was at background
+levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+30 Nov - 02 Dec. The proton flux is expected to remain at background
+levels through 02 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters were mildly enhanced this period as positive
+polarity coronal hole effects transitioned to nominal conditions. Total
+field strength was at or below 6 nT. No significant periods of southward
+Bz were observed. Solar wind speeds varied between 383-449 km/s. Phi
+angle was variable.
+
+.Forecast...
+The solar wind environment is expected to continue at nominal levels
+over 30 Nov - 02 Dec.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet to unsettled levels.
+
+.Forecast...
+The geomagnetic field is expected to be at mostly quiet levels on 30 Nov
+- 02 Dec under nominal solar wind conditions.
