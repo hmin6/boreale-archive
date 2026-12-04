@@ -1,0 +1,56 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 04 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity returned to low levels. Only low-level C-class activity
+was observed during the period. A new region emerged in the SE quadrant
+and was assigned Region 4589 (S15W15, Dro/beta). Only minor changes were
+observed in the remained numbered active regions on the visible disk.
+
+No Earth-directed CMEs were identified in the available coronagraph
+imagery.
+
+.Forecast...
+Solar activity is expected to be at low levels, with a chance for
+M-class flare (R1-R2/Minor-Moderate) activity, on 04-06 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 2,990 pfu at 03/1405 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to decrease to normal
+to moderate levels on 04-05 Dec following elevated geomagnetic field
+activity, before increasing to high levels on 06 Dec. The greater than
+10 MeV proton flux is expected to remain at background levels through 06
+Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters suggested the onset of influence form a negative
+polarity CH HSS. Total magnetic field strength reached a peak of 12 nT
+and the Bz component reached as far south as -7 nT. Solar wind speeds
+increased from ~400 km/s to ~600 km/s after 04/0430 UTC. Phi angle was
+predominantly oriented in the negative solar sector following the
+increase in solar wind speeds.
+
+.Forecast...
+The solar wind environment is expected to be enhanced over 04-06 Dec due
+to the continued influence of a recurrent negative polarity CH HSS.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic activity was quiet to unsettled.
+
+.Forecast...
+Periods of G1 (Minor) geomagnetic storming are likely on 04-05 Dec, with
+periods of active conditions likely on 06 Dec, due to negative polarity
+CH HSS influences.
