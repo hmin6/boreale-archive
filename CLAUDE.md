@@ -21,6 +21,9 @@ sources, their retention, and the layout.
 - Never push directly to main. The only exception is the snapshot workflow, which
   commits snapshots and manifest rows to main as github-actions[bot].
 - Don't add "Generated with Claude Code" to PR descriptions or Co-Authored-By lines to commits.
+- Don't mention Claude in checkbox notes, issue or PR bodies, comments, devlogs or docs.
+  Write a verification note as "Verified: <evidence>" (run link, commit, event log line,
+  email time).
 
 ## Working rules
 - Small, focused changes; explain non-obvious code so I can learn from it
