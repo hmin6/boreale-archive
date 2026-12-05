@@ -83,6 +83,26 @@ solar wind files. It will be re-measured after the first week (`git count-object
 If it exceeds 1 MB a day, the next step is to deduplicate unchanged files or move older
 snapshots to Release assets.
 
+## Monitoring
+A failed run reports itself, but a run that never starts can't. Between 2026-12-01 and
+2026-12-03 two gaps between runs exceeded 24 hours and 11 h 12 min of solar wind was lost
+while every run said "6/6 ok" ([#8](https://github.com/hmin6/boreale-archive/issues/8)).
+So a [healthchecks.io](https://healthchecks.io/) check, "boreale-archive snapshot", acts
+as a dead-man's switch: it alerts when an expected ping doesn't arrive.
+
+- **What's checked.** The last steps of the workflow ping the check. A run whose fetch
+  saved every source and whose commit was pushed sends a success ping. A run whose fetch
+  or push failed, or that was cancelled, pings `/fail`, which alerts at once.
+- **Period.** One success ping is expected every 12 hours (one per run), with 6 hours of
+  grace. A missed or late run alerts about 6 hours after it was due.
+- **Who gets alerts.** Email to the owner of the healthchecks.io account, who is the repo
+  owner.
+- **Ping URL.** Stored only in the repository secret `HEALTHCHECK_URL`, never committed.
+  If the secret is missing, the ping step logs a warning and skips. A failed ping never
+  fails the run.
+- **Testing the alert.** Run the workflow manually with `test_fail_ping` ticked: it saves
+  snapshots as usual but pings `/fail`. The next normal run brings the check back up.
+
 ## Development
 ```
 uv sync

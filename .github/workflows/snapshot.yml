@@ -8,6 +8,13 @@ on:
     # 00:30 and 12:30 UTC.
     - cron: "17 5,17 * * *"
   workflow_dispatch:
+    inputs:
+      # Lets a manual run test the healthchecks.io alert in minutes: snapshots are saved
+      # as usual, only the ping goes to /fail.
+      test_fail_ping:
+        description: "Ping healthchecks.io /fail (to test the alert email)"
+        type: boolean
+        default: false
 
 # The repo default is read-only; the commit step needs to push.
 permissions:
@@ -44,6 +51,7 @@ jobs:
         run: python snapshot.py
 
       - name: Commit snapshots and manifest
+        id: commit
         if: ${{ !cancelled() }}
         env:
           SUMMARY: ${{ steps.fetch.outputs.summary }}
@@ -63,6 +71,42 @@ jobs:
           done
           echo "::error::Push failed after 3 attempts."
           exit 1
+
+      # Dead-man's switch (#8): healthchecks.io emails if no success ping arrives within
+      # 12 h + 6 h grace, which catches runs that never start. always(): a failed or
+      # cancelled run still reports /fail. continue-on-error: a healthchecks.io outage
+      # must never fail an archive run.
+      - name: Ping healthchecks.io
+        if: always()
+        continue-on-error: true
+        # curl's own worst case: 6 tries × 10 s plus 1+2+4+8+16 s backoff ≈ 90 s.
+        timeout-minutes: 3
+        env:
+          # The secret goes through env, never pasted into the script; GitHub masks it in logs.
+          HC_URL: ${{ secrets.HEALTHCHECK_URL }}
+          FETCH: ${{ steps.fetch.outcome }}
+          COMMIT: ${{ steps.commit.outcome }}
+          SUMMARY: ${{ steps.fetch.outputs.summary }}
+          TEST_FAIL: ${{ inputs.test_fail_ping }}
+        run: |
+          if [ -z "$HC_URL" ]; then
+            echo "::warning::Secret HEALTHCHECK_URL is not set; skipping the ping."
+            exit 0
+          fi
+          url="${HC_URL%/}"   # strip a trailing slash so "/fail" appends cleanly
+          # The commit step only succeeds after a successful push. The fetch step's outcome
+          # stays "failure" even with continue-on-error (its conclusion is what turns green).
+          if [ "$FETCH" = success ] && [ "$COMMIT" = success ] && [ "$TEST_FAIL" != true ]; then
+            kind=success
+          else
+            kind=fail
+            url="$url/fail"
+          fi
+          echo "Pinging $kind (fetch=$FETCH, commit=$COMMIT, test_fail_ping=${TEST_FAIL:-false})"
+          # Flags as recommended by healthchecks.io/docs/bash/. The POST body shows up in
+          # the check's event log.
+          curl -fsS -m 10 --retry 5 -o /dev/null \
+            --data-raw "fetch=$FETCH commit=$COMMIT sources=${SUMMARY:-?} ok" "$url"
 
       - name: Fail the run if any source failed
         if: steps.fetch.outcome == 'failure'
