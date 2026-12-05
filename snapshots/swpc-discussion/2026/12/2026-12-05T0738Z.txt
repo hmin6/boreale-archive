@@ -1,0 +1,54 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 05 0030 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels with C-class flare activity observed
+during the period. Only minor changes were observed in the five numbered
+active regions with sunspots. No Earth-directed CMEs were identified in
+the available coronagraph imagery.
+
+.Forecast...
+Solar activity is expected to be at low levels, with a slight chance for
+M-class flare (R1-R2/Minor-Moderate) activity, on 05-07 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux was at normal to moderate levels.
+The greater than 10 MeV proton flux remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to be at normal to
+moderate levels on 05 Dec, before increasing to high levels on 06-07
+Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 07 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters suggested the onset of negative polarity CH HSS
+influences. Total magnetic field strength reached a peak of 13 nT and
+the Bz component reached as far south as -7 nT. Solar wind speeds
+increased from a low of around 375 km/s early this period to a peak of
+around 606 km/s observed at 04/0640 UTC, before steadying between
+500-550 km/s in the hours following. Phi angle was predominantly
+oriented in the negative solar sector.
+
+.Forecast...
+The solar wind environment is expected to remain enhanced over 05-06 Dec
+due to continued negative polarity CH HSS influences. Weakly enhanced
+conditions are expected on 07 Dec as CH HSS influences wane.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet to unsettled levels.
+
+.Forecast...
+Periods of G1 (Minor) geomagnetic storming are likely on 05 Dec, with
+periods of active conditions likely on 06 Dec, due to negative polarity
+CH HSS influences. Quiet to unsettled levels are likely on 07 Dec as -CH
+HSS influences gradually wane.
