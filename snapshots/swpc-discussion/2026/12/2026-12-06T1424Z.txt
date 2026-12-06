@@ -1,0 +1,55 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 06 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels with low-level C-class flare activity
+observed during the period. Only minor changes were observed in the
+spotted active regions on the visible disk.
+
+A CME associated with an eruption in the vicinity of Region 4589
+(S16W45, Cao/beta) at around 05/2300 UTC, and first visible in LASCO C2
+imagery off the SW after 06/0600 UTC, is being analyzed for a potential
+Earth-directed component. Other recent CMEs from this region were
+analyzed and model output suggested no component along the Earth-Sun
+line.
+
+.Forecast...
+Solar activity is expected to be at low levels, with a slight chance for
+M-class flare (R1-R2/Minor-Moderate) activity, on 06-08 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels, wit a peak
+flux of 1,517 pfu at 1025 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+06-08 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 08 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters suggested the continued influence of a negative
+polarity CH HSS. Total magnetic field strength reached a peak of 8 nT
+and the Bz component reached as far south as -6 nT. Solar wind speeds
+varied between ~375 to ~475 km/s. Phi angle was predominantly oriented
+in the negative solar sector.
+
+.Forecast...
+The solar wind environment is expected to remain enhanced on 06-08 Dec
+due to continued negative polarity CH HSS influences.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet to unsettled levels.
+
+.Forecast...
+The geomagnetic field is expected to reach unsettled levels on 06-08 Dec
+as negative polarity CH HSS influences continue.
