@@ -1,0 +1,60 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 07 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels with C-class flare activity observed
+during the period. Regions 4587 (S05E14, Dai/beta) and 4588 (S11E25,
+Cao/beta) each developed a few additional trailer spots this period.
+
+Other activity included an impulsive C1.4 flare at 06/1724 UTC,
+accompanied by a Type-II radio sweep (estimated velocity 521 km/s), from
+newly numbered Region 4590 (N15W15, Dro/beta). EUV darkening was
+observed in the vicinity of the eruption site following the flare,
+however, no CME signature was identified in subsequent coronagraph
+imagery.
+
+.Forecast...
+Solar activity is expected to be at low levels, with a slight chance for
+M-class flare (R1-R2/Minor-Moderate) activity, on 07-09 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 2,622 pfu observed. The greater than 10 MeV proton flux remained
+at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+07-09 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 09 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters suggested the continued influence of a negative
+polarity CH HSS. Total magnetic field strength reached a peak of 12 nT
+and the Bz component reached as far south as -7 nT. Solar wind speeds
+varied increased from ~350 km/s to a peak of ~600 km/s. Phi angle was
+predominantly oriented in the negative solar sector.
+
+.Forecast...
+The solar wind environment is expected to remain mildly enhanced over
+07-09 Dec due to continued negative polarity CH HSS influences. An
+additional enhancement is possible on 09 Dec due to the anticipated
+glancing-blow arrival of a CME that left the Sun on 05 Dec.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet to unsettled levels.
+
+.Forecast...
+The geomagnetic field is expected to be at quiet to unsettled levels on
+07-08 Dec as negative polarity CH HSS influences continue. Periods of
+active conditions are likely on 09 Dec due to a combination of continued
+CH HSS influences and the possible glancing-blow arrival of the 05 Dec
+CME.
