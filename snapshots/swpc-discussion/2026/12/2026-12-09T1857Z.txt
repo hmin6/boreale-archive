@@ -1,0 +1,56 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 09 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at very low to low levels. The largest flare was a
+C2.5 at 08/1505 UTC from Region 4587 (S03W12, Dki/beta), which continued
+to exhibit growth over the period. Slight decay was observed in Region
+4588 (S12W00, Cao/beta).
+
+No Earth-directed CMEs were observed in available coronagraph imagery.
+
+.Forecast...
+Solar activity is expected to be at low levels, with a slight chance for
+M-class flare (R1-R2/Minor-Moderate) activity on 09-11 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 4,172 pfu observed at 08/1755 UTC. The greater than 10 MeV
+proton flux remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+09-11 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 11 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters reflected the continued minor and waning influence
+of a negative polarity CH HSS. Total field ranged from 1-5 nT while the
+Bz component was between +4/-3 nT. Solar wind speed decreased from
+approximately 490 km/s to near 420 km/s. Phi angle was predominantly
+oriented in the negative solar sector.
+
+.Forecast...
+The solar wind environment is expected to remain mildly enhanced over
+09-10 Dec due to continued negative polarity CH HSS influences. An
+additional enhancement is possible on 09 Dec due to the anticipated
+glancing-blow arrival of a CME that left the Sun on 05 Dec. 11 Dec is
+anticipated to return to background conditions.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet levels.
+
+.Forecast...
+The geomagnetic field is expected to be at quiet to unsettled levels,
+with a chance for active periods, on 09 Dec as negative polarity CH HSS
+influences continue with possible influences of a glancing CME from 05
+Dec. Quiet to unsettled levels are expected on 10-11 Dec.
