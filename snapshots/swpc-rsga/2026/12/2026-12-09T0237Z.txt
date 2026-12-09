@@ -1,0 +1,50 @@
+:Product: Report of Solar-Geophysical Activity
+:Issued: 2026 Dec 08 2200 UTC
+# Prepared jointly by the U.S. Dept. of Commerce, NOAA,
+# Space Weather Prediction Center and the U.S. Air Force.
+#
+Joint USAF/NOAA Solar Geophysical Activity Report and Forecast
+SDF Number 342 Issued at 2200Z on 08 Dec 2026
+
+IA.  Analysis of Solar Active Regions and Activity from 07/2100Z to
+08/2100Z: Solar activity has been at low levels for the past 24 hours.
+There are currently 5 numbered sunspot regions on the disk.
+IB.  Solar Activity Forecast: Solar activity is expected to be low with
+a slight chance for an M-class flare on days one, two, and three (09
+Dec, 10 Dec, 11 Dec).
+
+IIA.  Geophysical Activity Summary 07/2100Z to 08/2100Z: The geomagnetic
+field has been at quiet levels for the past 24 hours. Solar wind speed
+reached a peak of 570 km/s at 07/2155Z. Total IMF reached 5 nT at
+07/2134Z. The maximum southward component of Bz reached -4 nT at
+08/0650Z. Electrons greater than 2 MeV at geosynchronous orbit reached a
+peak level of 4172 pfu at 08/1755Z.
+IIB.  Geophysical Activity Forecast: The geomagnetic field is expected
+to be at quiet to active levels on day one (09 Dec), quiet to unsettled
+levels on day two (10 Dec) and quiet levels on day three (11 Dec).
+
+III.  Event probabilities 09 Dec-11 Dec
+Class M    15/15/15
+Class X    01/01/01
+Proton     01/01/01
+PCAF       green
+
+IV.  Penticton 10.7 cm Flux
+Observed           08 Dec 121
+Predicted   09 Dec-11 Dec 120/120/115
+90 Day Mean        08 Dec 109
+
+V.  Geomagnetic A Indices
+Observed Afr/Ap 07 Dec  005/009
+Estimated Afr/Ap 08 Dec  006/006
+Predicted Afr/Ap 09 Dec-11 Dec  011/012-007/003-006/005
+
+VI.  Geomagnetic Activity Probabilities 09 Dec-11 Dec
+A.  Middle Latitudes
+Active                30/15/10
+Minor Storm           15/05/01
+Major-severe storm    01/01/01
+B.  High Latitudes
+Active                15/15/15
+Minor Storm           30/25/20
+Major-severe storm    40/25/20
