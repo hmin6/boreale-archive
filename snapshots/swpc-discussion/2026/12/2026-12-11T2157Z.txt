@@ -1,0 +1,54 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 11 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at very low to low levels. The largest flares were
+two C2.0 at 10/1839 UTC from Region 4588 (S12W26, Cao/beta) and 10/2245
+UTC from Region 4590 (N16W67, Dai/beta-gamma). Slight decay was observed
+in Region 4588 and in the smaller intermediate spots of Region 4587
+(S03W39, Dki/beta). Region 4590 continued to show growth and
+consolidation. New Region 4591 (N18W26, Axx/alpha) was numbered.
+
+No Earth-directed CMEs were observed in available satellite imagery.
+
+.Forecast...
+Solar activity is expected to be at low levels, with a slight chance for
+M-class flare (R1-R2/Minor-Moderate) activity on 11-13 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 3,431 pfu observed at 10/1455 UTC. The greater than 10 MeV
+proton flux remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+11-12 Dec. Normal to moderate levels are expected on 13 Dec due to CH
+HSS influences. The greater than 10 MeV proton flux is expected to
+remain at background levels through 13 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters were at nominal levels. Total field ranged from
+2-7 nT while the Bz component was between +6/-5 nT. Solar wind speed
+ranged from ~340-450 km/s. Phi angle was predominantly negative (towards
+the Sun).
+
+.Forecast...
+Near nominal solar wind conditions are expected for 11-12 Dec.
+Enhancements from a positive polarity CH HSS are expected on 13 Dec.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was quiet to unsettled.
+
+.Forecast...
+Mostly quiet conditions are expected on 11-12 Dec. Unsettled to active
+levels are likely on 13 Dec due to the anticipated positive polarity CH
+HSS.
