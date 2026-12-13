@@ -1,0 +1,51 @@
+:Product: Report of Solar-Geophysical Activity
+:Issued: 2026 Dec 12 2200 UTC
+# Prepared jointly by the U.S. Dept. of Commerce, NOAA,
+# Space Weather Prediction Center and the U.S. Air Force.
+#
+Joint USAF/NOAA Solar Geophysical Activity Report and Forecast
+SDF Number 346 Issued at 2200Z on 12 Dec 2026
+
+IA.  Analysis of Solar Active Regions and Activity from 11/2100Z to
+12/2100Z: Solar activity has been at low levels for the past 24 hours.
+There are currently 4 numbered sunspot regions on the disk.
+IB.  Solar Activity Forecast: Solar activity is expected to be low with
+a slight chance for an M-class flare on day one (13 Dec) and likely to
+be low with a slight chance for an M-class flare on days two and three
+(14 Dec, 15 Dec).
+
+IIA.  Geophysical Activity Summary 11/2100Z to 12/2100Z: The geomagnetic
+field has been at quiet to active levels for the past 24 hours. Solar
+wind speed reached a peak of 470 km/s at 12/0337Z. Total IMF reached 8
+nT at 11/2254Z. The maximum southward component of Bz reached -6 nT at
+11/2320Z. Electrons greater than 2 MeV at geosynchronous orbit reached a
+peak level of 975 pfu at 12/1700Z.
+IIB.  Geophysical Activity Forecast: The geomagnetic field is expected
+to be at quiet to active levels on days one and two (13 Dec, 14 Dec) and
+quiet to unsettled levels on day three (15 Dec).
+
+III.  Event probabilities 13 Dec-15 Dec
+Class M    15/10/10
+Class X    01/01/01
+Proton     01/01/01
+PCAF       green
+
+IV.  Penticton 10.7 cm Flux
+Observed           12 Dec 106
+Predicted   13 Dec-15 Dec 100/97/95
+90 Day Mean        12 Dec 110
+
+V.  Geomagnetic A Indices
+Observed Afr/Ap 11 Dec  005/008
+Estimated Afr/Ap 12 Dec  007/008
+Predicted Afr/Ap 13 Dec-15 Dec  010/012-012/012-008/010
+
+VI.  Geomagnetic Activity Probabilities 13 Dec-15 Dec
+A.  Middle Latitudes
+Active                30/30/25
+Minor Storm           15/15/10
+Major-severe storm    01/01/01
+B.  High Latitudes
+Active                15/15/15
+Minor Storm           30/30/25
+Major-severe storm    40/40/35

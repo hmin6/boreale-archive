@@ -1,0 +1,56 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 13 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels. A few C-class flares were observed
+from a region beyond the west limb during the period. Activity was at
+very low levels for the remainder of the period. Continued decay was
+observed in both Region 4587 (S02W64, Dso/beta) and Region 4588 (S11W54,
+Cao/beta). Region 4592 (N18E59, Hsx/alpha) was stable and inactive.
+
+No Earth-directed CMEs were observed.
+
+.Forecast...
+Solar activity is expected to be low with a slight chance for an M-class
+flare (R1/R2-Minor/Moderate radio blackouts) on 13 Dec and likely to be
+low with a slight chance for an M-class flare (R1/R2-Minor/Moderate
+radio blackouts) on 14-15 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux was at normal to moderate levels.
+The greater than 10 MeV proton flux remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to be at normal to
+moderate levels on 13 Dec, with a chance to reach high levels on 14-15
+Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 15 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters were at nominal levels. Total field was at a
+steady 3-4 nT, while the Bz component varied between +/-4 nT. The solar
+wind speed gradually decreased from a peak of about 407 km/s to end the
+period at ~325 km/s. Phi angle was variable throughout the period.
+
+.Forecast...
+Mostly nominal solar wind conditions are expected before enhancements
+from a positive polarity CH HSS are expected to begin mid to late day on
+13 Dec and last though 15 Dec.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet levels.
+
+.Forecast...
+Mostly quiet to isolated active conditions, with a chance for isolated
+G1 (Minor) storming, are expected on 13-14 Dec. Unsettled to active
+levels are expected on 15 Dec due to the anticipated positive polarity
+CH HSS.
