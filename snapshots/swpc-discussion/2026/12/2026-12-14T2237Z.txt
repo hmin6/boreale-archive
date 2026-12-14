@@ -1,0 +1,60 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 14 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels. Most of the periods C-flare activity
+originated from a region beyond the west limb, the largest of which was
+a C5.2 flare at 13/2351 UTC. Region 4588 (S11W67, Cao/beta) produced a
+C2.5 flare at 13/2326 UTC.
+
+Continued decay was observed in both Region 4587 (S03W82, Cso/beta) and
+Region 4588 as they neared the western limb. Region 4592 (N18E43,
+Cso/beta) added a small trailer spot, but remained inactive.
+
+No Earth-directed CMEs were observed.
+
+.Forecast...
+Solar activity is likely to be low with a slight chance for an M-class
+flare (R1/R2-Minor/Moderate radio blackouts) on 14-16 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak of
+1,313 pfu at 13/1800 UTC. The greater than 10 MeV proton flux remained
+at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to be at moderate to
+high levels on 14-16 Dec. The greater than 10 MeV proton flux is
+expected to remain at background levels through 16 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters were at nominal levels through about 13/1800 UTC.
+Total field was at a steady 3-4 nT, Bz was mainly north, solar wind
+speed was around 350 km/s, and Phi angle was in a mostly northward
+orientation. Just after 13/1800 UTC, a weak magnetic enhancement was
+observed. Total field began a gradual increase to reach a peak near 10
+nT, with Bz increasing to near 9 nT simultaneously. Solar wind speeds
+gradually increased to a peak of near 435 km/s. The Phi angle rotated to
+a mostly southward orientation after about 13/2230 UTC.
+
+.Forecast...
+A weakly enhanced solar wind environment is likely to persist on 14 Dec
+before beginning to subside by 15-16 Dec as influence from a positive
+polarity CH HSS persists then weakens.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet to unsettled levels.
+
+.Forecast...
+Quiet to isolated active conditions, with a chance for G1 (Minor)
+storming, are expected on 14-15 Dec. Unsettled levels are expected on 16
+Dec due to diminishing positive polarity CH HSS.

@@ -1,0 +1,25 @@
+:Product: Geomagnetic Forecast
+:Issued: 2026 Dec 14 2205 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+NOAA Ap Index Forecast
+Observed Ap 13 Dec 002
+Estimated Ap 14 Dec 012
+Predicted Ap 15 Dec-17 Dec 010-008-012
+
+NOAA Geomagnetic Activity Probabilities 15 Dec-17 Dec
+Active                25/20/35
+Minor storm           15/10/20
+Moderate storm        01/01/05
+Strong-Extreme storm  01/01/01
+
+NOAA Kp index forecast 15 Dec - 17 Dec
+             Dec 15    Dec 16    Dec 17
+00-03UT        2.67      2.67      3.00      
+03-06UT        2.67      2.33      2.00      
+06-09UT        2.33      2.00      2.00      
+09-12UT        2.33      2.00      2.67      
+12-15UT        2.33      2.00      2.67      
+15-18UT        2.33      2.33      2.67      
+18-21UT        2.00      2.33      2.67      
+21-00UT        2.33      2.00      3.00      
