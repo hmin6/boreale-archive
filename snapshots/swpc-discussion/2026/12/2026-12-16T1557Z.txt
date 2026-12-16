@@ -1,0 +1,58 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 16 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at very low levels. Region 4592 (N17E18, Hrx/alpha)
+was stable, while Region 4593 (S19E52, Bxo/beta) continued to show mild
+flux emergence and spot evolution. No Earth-directed CMEs were observed
+in available coronagraph imagery.
+
+.Forecast...
+Solar activity is likely to remain at very low levels with a chance for
+isolated C-class flare activity through 18 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux remained at normal to moderate
+levels and the greater than 10 MeV proton flux remained at background
+levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to remain at normal to
+moderate levels through 18 Dec; however, a chance for high levels on 18
+Dec can not be ruled out. The greater than 10 MeV proton flux is
+expected to remain at background levels through 18 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters reflected weak positive polarity CH HSS
+influences, returning to background levels by the end of the reporting
+period. Total magnetic field (Bt) decreased from slightly elevated
+levels of 8 nT to 6 nT by the end of the period. The Bz (north-south)
+component was approximately -5 nT for an hour at the beginning of the
+period but was otherwise fairly neutral. Solar wind speeds decreased
+from ~430 km/s to end the period around 380 km/s. The phi angle was
+predominantly positive (away from the Sun).
+
+.Forecast...
+The current solar wind regime is anticipated to continue through 16 Dec.
+Negative polarity CH HSS influences are then likely to begin by early on
+17 Dec and carrying on through 18 Dec.
+
+Geospace
+
+.24 hr Summary...
+Geomagnetic field activity was quiet to unsettled.
+
+.Forecast...
+Quiet to unsettled conditions are expected on 16 Dec under waning
+positive polarity CH HSS effects. Unsettled to active levels are then
+expected on 17 Dec as negative polarity CH HSS effects begin. Quiet to
+unsettled conditions, with a chance for occasional active periods, are
+expected to close out the three day forecast on 18 Dec under ongoing
+negative polarity CH HSS effects.
