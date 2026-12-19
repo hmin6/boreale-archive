@@ -1,0 +1,59 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 19 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at very low levels following a few B-level
+enhancements. Region 4593 (S18E09, Cao/beta) and Region 4594 (N14E38,
+Bxo/beta) exhibited slight growth during the period, both gaining leader
+spots as well as overall areal gains. Region 4592 (N17W24, Hrx/alpha)
+was stable and inactive. Region 4595 (S01, L=009) decayed to plage.
+
+No Earth directed CMEs were observed in available coronagraph imagery.
+
+.Forecast...
+Solar activity is likely to remain at very low levels with a chance for
+isolated C-class flare activity through 21 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux remained at normal to moderate
+levels and the greater than 10 MeV proton flux remained at background
+levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to remain at normal to
+moderate levels through 19 Dec, likely returning to high levels on 20-21
+Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 21 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was indicative of a background solar wind
+regime through most of the period. Total magnetic field (Bt) averaged
+near 5 nT, the Bz component was predominantly +/- 5 nT, and solar wind
+speeds decreased to end the period near 300 km/s. The phi angle was
+predominantly positive (away from the Sun). After about 19/0615 UTC,
+total field increased to 8 nT, Bz hit -8 nT briefly, and the phi angle
+rotated to a negative angle.
+
+.Forecast...
+Background solar wind conditions are likely to persist through 19 Dec.
+Enhancements associated with the anticipated arrival of the 17 Dec CME
+are then expected by mid-late day on 20 Dec, continuing into 21 Dec.
+
+Geospace
+
+.24 hr Summary...
+Geomagnetic field activity was quiet to unsettled.
+
+.Forecast...
+Quiet conditions are expected on 19 Dec under a nominal solar wind
+regime. By 20-21 Dec, CME effects from the 17 Dec CME are anticipated,
+elevating the geomagnetic response to active levels with G1 (Minor)
+storm levels likely and a chance for an isolated G2 (Mod) storming
+period.
