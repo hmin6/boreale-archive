@@ -1,0 +1,56 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 21 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity remained at very low levels. Regions 4592 (N17W49,
+Axx/alpha), 4593 (S16W17, Cai/beta) and 4594 (N12E11, Hrx/alpha)
+continued as small, simple groups and remained quiet during the period.
+
+No new CMEs were noted in available coronagraph imagery.
+
+.Forecast...
+Solar activity is expected to remain at very low levels with a slight
+chance for isolated C-class flare activity through 23 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux remained at normal to moderate
+levels and the greater than 10 MeV proton flux remained at background
+levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to remain at normal to
+moderate levels through 23 Dec. The greater than 10 MeV proton flux is
+expected to remain at background levels through 23 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment continued at background levels. The total
+field fluctuated between 2-9 nT. Bz was variable between +/-7 nT for
+most of the period. Solar wind speeds were varied between 325-385 km/s.
+The phi angle slowly oscillated from a positive position to a negative
+orientation.
+
+.Forecast...
+Enhancements in the solar wind are expected late on 21 Dec with the
+anticipated arrival of the 17 Dec CME. These enhancements are expected
+to continue into 22 Dec. CME influence should begin to diminish by 23
+Dec.
+
+Geospace
+
+.24 hr Summary...
+Geomagnetic field activity was at quiet to unsettled levels.
+
+.Forecast...
+The 17 Dec CME is anticipated to arrive late on 21 Dec, pushing
+geomagnetic responses to active levels with G1 (Minor) storm levels
+likely and a chance for an isolated G2 (Mod) storming period. CME
+effects are expected to continue on 22 Dec with unsettled to active
+conditions persisting. Diminishing CME influences are then expected by
+23 Dec, bringing geomagnetic activity back to unsettled levels.
