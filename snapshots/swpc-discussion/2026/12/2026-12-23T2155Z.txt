@@ -1,0 +1,87 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 23 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at very low levels. Region 4593 (S16W43, Cro/beta)
+remained relatively quiet, only producing B-level enhancements, and
+exhibited minor growth primarily in its trailing spots as they underwent
+consolidation. New spots were observed near N03E36, but remained
+unassigned a region number due to a lack of activity and time elapsed
+since emergence. A new region is beginning to rotate onto the visible
+disk is the south; this region will be numbered when it has rotated on
+sufficiently for analysis.
+
+Several CMEs were observed this period, though none are expected to have
+an Earth-directed component. Two eruptions off the northeast, one first
+seen in LASCO C2 coronagraph imagery at approximately 22/1400 UTC and
+another observed by C2 imagery at approximately 22/2112 UTC, were
+analyzed to have a source on far side and thus not Earth-directed
+determination. A very slow eruption in the southwest, observed in C2 at
+roughly 22/1912 UTC, was also determined to likely have a farside
+source. Lastly, another eruption in the northeast was observed in C2
+starting at approximately 23/0625 UTC, with material erupting just on
+disk at the east limb in GOES SUVI 304 imagery around that time, though
+the partial-halo nature of the CME means a more explosive farside source
+cannot be necessarily ruled out. Modeling of this eruption is currently
+on going, though given the potential source locations, no Earth impact
+is currently anticipated.
+
+.Forecast...
+Solar activity is expected to remain at very low levels with a slight
+chance (20%) for isolated C-class flare activity through 24 Dec. C-class
+flare probabilities rise slightly (25%) on 25 Dec with the possible
+return of old active region 4590.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux remained at normal to moderate
+levels and the greater than 10 MeV proton flux remained at background
+levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to remain at normal to
+moderate levels through 25 Dec. The greater than 10 MeV proton flux is
+expected to remain at background levels through 25 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment largely reflected ambient-like conditions
+until approximately 23/0555 UTC. Before this point, total magnetic field
+(Bt) averaged 2 nT, the Bz (north-south) component was fairly neutral,
+and the solar wind speed averaged 310 km/s, with a phi angle of solidly
+positive (away from the Sun) orientation after 22/1600 UTC.
+
+After this point, the density, temperature, and Bt all began to steadily
+increase, with Bt reaching a max of 18 nT at 23/1149 UTC. Bz began to
+rotate after this point as well, reaching maximum southward deflections
+of > -5 nT several times, with the largest being -13 nT at 23/1148 UTC;
+the phi angle also had a few short intervals of negative orientation.
+Solar wind speeds started increasing very slowly, reaching ~340 km/s by
+the end of the period.
+
+.Forecast...
+Enhancements to the solar wind environment due to recurrent, positive
+polarity coronal hole high speed stream (CH HSS) influences are likely
+to begin by mid to late 23 Dec with faster solar wind persisting through
+most of 25 Dec. An additional disturbance is possible on 23 Dec due to
+minor glancing influences from a CME that left the Sun on 19 Dec, but
+confidence is lower in this outcome.
+
+Geospace
+
+.24 hr Summary...
+Geomagnetic field activity was quiet.
+
+.Forecast...
+Mostly quiet conditions are expected to give way to unsettled to active
+periods by late on 23 Dec due to recurrent, positive polarity CH HSS
+effects. G1 (Minor) geomagnetic storms are likely, particularly during
+the early periods, of 24 Dec as driving solar wind conditions
+potentially reach their peak. Unsettled to active conditions, with
+isolated quiet periods, are then expected to persist through 25 Dec and
+CH HSS effects continue.
