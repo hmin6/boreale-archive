@@ -1,0 +1,47 @@
+:Product: Report of Solar-Geophysical Activity
+:Issued: 2026 Dec 23 2200 UTC
+# Prepared jointly by the U.S. Dept. of Commerce, NOAA,
+# Space Weather Prediction Center and the U.S. Air Force.
+#
+Joint USAF/NOAA Solar Geophysical Activity Report and Forecast
+SDF Number 357 Issued at 2200Z on 23 Dec 2026
+
+IA.  Analysis of Solar Active Regions and Activity from 22/2100Z to
+23/2100Z: Solar activity has been at very low levels for the past 24
+hours.
+IB.  Solar Activity Forecast: NA
+
+IIA.  Geophysical Activity Summary 22/2100Z to 23/2100Z: The geomagnetic
+field has been at quiet levels for the past 24 hours. Solar wind speed
+reached a peak of 317 km/s at 22/2125Z. Electrons greater than 2 MeV at
+geosynchronous orbit reached a peak level of 321 pfu at 22/2340Z.
+IIB.  Geophysical Activity Forecast: The geomagnetic field is expected
+to be at quiet to minor storm levels on day one (24 Dec), quiet to
+active levels on day two (25 Dec) and quiet to unsettled levels on day
+three (26 Dec). Protons greater than 10 Mev NA.
+
+III.  Event probabilities 24 Dec-26 Dec
+Class M    05/05/05
+Class X    01/01/01
+Proton     01/01/01
+PCAF       green
+
+IV.  Penticton 10.7 cm Flux
+Observed           23 Dec 088
+Predicted   24 Dec-26 Dec 90/95/95
+90 Day Mean        23 Dec 108
+
+V.  Geomagnetic A Indices
+Observed Afr/Ap 22 Dec  001/003
+Estimated Afr/Ap 23 Dec  013/017
+Predicted Afr/Ap 24 Dec-26 Dec  018/021-010/012-008/010
+
+VI.  Geomagnetic Activity Probabilities 24 Dec-26 Dec
+A.  Middle Latitudes
+Active                40/30/20
+Minor Storm           25/10/05
+Major-severe storm    05/01/01
+B.  High Latitudes
+Active                10/15/15
+Minor Storm           25/30/25
+Major-severe storm    65/40/25
