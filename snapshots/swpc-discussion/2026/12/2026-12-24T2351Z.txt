@@ -1,0 +1,76 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 24 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels, with one C1.5 flare at 24/1108 UTC
+from newly numbered Region 4597 (S09E72, Cao/beta). Region 4593 (S15W56,
+Cro/beta) continued a slowly decaying trend, which was most pronounced
+in its leading spots. Region 4596 (N04E15, Axx/alpha) continued to decay
+nearly to plage.
+
+Coronal dimming was noted in GOES-19 SUVI 195 imagery beginning just
+before 23/1608 UTC. A CME possibly associated with this dimming then was
+first seen in LASCO C2 coronagraph imagery near 23/1636 UTC. Modeling of
+this event assumed the relation and indicated potential glancing
+influences on 27 Dec. Analysis and modeling of this event is low
+confidence due to a lack of STEREO-A coronagraph imagery and far side
+events in the field of view during the time of the initial coronal
+dimming.
+
+Two additional CMEs were observed this reporting period. The first,
+visible in the northeast at approximately 23/2212 UTC in LASCO C2, was
+determined to be farsided given the lack of an on-disk source. The
+second was a large partial halo from the east, associated with a Type II
+radio sweep (1377 km/s) and expansive fieldline movement in GOES-19 SUVI
+284. While the source was beyond the east limb, the width of the
+structure warranted further analysis. Modeling indicates that the CME
+should pass behind Earths orbit and no arrival is anticipated at the
+current time.
+
+.Forecast...
+Solar activity is expected to remain at very low levels with a chance
+(25%) for isolated C-class flare activity through 26 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux remained at normal to moderate
+levels and the greater than 10 MeV proton flux remained at background
+levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to remain at normal to
+moderate levels through 26 Dec. The greater than 10 MeV proton flux is
+expected to remain at background levels through 26 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+Solar wind parameters were indicative of positive polarity coronal hole
+high speed stream (CH HSS) onset. Total magnetic field (Bt) began the
+reporting period at 17 nT and decreased sporadically throughout the
+period, ending it at 9 nT. The Bz (north-south) component spent two
+thirds of the reporting period southward: reaching -14 nT twice within
+the first six hours of the period, and then flucuating between roughly
+-3 to -12 nT for 9 hours. Solar wind speeds rose from ambient-like
+levels near 300 km/s to 650-675 km/s by the end of the reporting period.
+Phi was predominantly positive.
+
+.Forecast...
+The effects of the CH HSS are anticipated continue through 24 Dec and
+gradually diminish over the course of 25 and 26 Dec.
+
+Geospace
+
+.24 hr Summary...
+Geomagnetic field activity was at active to G2 (Moderate) geomagnetic
+storming levels throughout the reporting period.
+
+.Forecast...
+Active to G1 (Minor) geomagnetic storms are expected throughout the
+remainder of 24 Dec. Quiet to unsettled conditions, with isolated to
+occasional active periods, are then expected for 25 Dec and the early
+portion of 26 Dec before mostly quiet levels prevail.

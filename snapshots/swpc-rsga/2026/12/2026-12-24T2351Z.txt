@@ -1,0 +1,52 @@
+:Product: Report of Solar-Geophysical Activity
+:Issued: 2026 Dec 24 2200 UTC
+# Prepared jointly by the U.S. Dept. of Commerce, NOAA,
+# Space Weather Prediction Center and the U.S. Air Force.
+#
+Joint USAF/NOAA Solar Geophysical Activity Report and Forecast
+SDF Number 358 Issued at 2200Z on 24 Dec 2026
+
+IA.  Analysis of Solar Active Regions and Activity from 23/2100Z to
+24/2100Z: Solar activity has been at low levels for the past 24 hours.
+There are currently 2 numbered sunspot regions on the disk.
+IB.  Solar Activity Forecast: Solar activity is expected to be very low
+with a chance for a C-class flares on days one and two (25 Dec, 26 Dec)
+and expected to be very low with a chance for a C-class flares and a
+slight chance for an M-class flare on day three (27 Dec).
+
+IIA.  Geophysical Activity Summary 23/2100Z to 24/2100Z: The geomagnetic
+field has been at active to major storm levels for the past 24 hours.
+Solar wind speed reached a peak of 685 km/s at 24/1230Z. Total IMF
+reached 15 nT at 23/2222Z. The maximum southward component of Bz reached
+-12 nT at 24/0150Z. Electrons greater than 2 MeV at geosynchronous orbit
+reached a peak level of 2560 pfu at 24/1900Z.
+IIB.  Geophysical Activity Forecast: The geomagnetic field is expected
+to be at quiet to minor storm levels on day one (25 Dec), quiet to
+unsettled levels on day two (26 Dec) and quiet to active levels on day
+three (27 Dec).
+
+III.  Event probabilities 25 Dec-27 Dec
+Class M    05/05/10
+Class X    01/01/01
+Proton     01/01/01
+PCAF       green
+
+IV.  Penticton 10.7 cm Flux
+Observed           24 Dec 092
+Predicted   25 Dec-27 Dec 93/95/100
+90 Day Mean        24 Dec 107
+
+V.  Geomagnetic A Indices
+Observed Afr/Ap 23 Dec  011/016
+Estimated Afr/Ap 24 Dec  025/037
+Predicted Afr/Ap 25 Dec-27 Dec  014/017-008/010-008/010
+
+VI.  Geomagnetic Activity Probabilities 25 Dec-27 Dec
+A.  Middle Latitudes
+Active                35/20/30
+Minor Storm           25/05/10
+Major-severe storm    05/01/01
+B.  High Latitudes
+Active                10/15/15
+Minor Storm           30/25/30
+Major-severe storm    55/25/40
