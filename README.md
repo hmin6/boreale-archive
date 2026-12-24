@@ -71,12 +71,21 @@ gunzip -c snapshots/swpc-rtsw-wind/2026/11/2026-11-06T0517Z.json.gz | sha256sum
 ```
 
 ## How it runs
-`.github/workflows/snapshot.yml` runs `python snapshot.py` at 05:17 and 17:17 UTC (and on
-manual dispatch), then commits the new files and manifest rows to main with the
+`.github/workflows/snapshot.yml` runs `python snapshot.py` at 05:17 and 17:17 UTC, with
+backups at 11:47 and 23:47 (and on manual dispatch), then commits the new files and manifest rows to main with the
 workflow's `GITHUB_TOKEN`. If a source fails, the others are still saved, the failure is
 written to the manifest, and the run is marked failed. The manifest is committed on every
 run, so the repo never goes 60 days without a commit (when GitHub would disable the
 schedule).
+
+GitHub can start a scheduled run hours late or drop it, so the day is split into two slots,
+05:17–17:16 and 17:17–05:16 UTC, and one complete run per slot is enough. A run first checks
+`manifest.csv`: if an earlier run in the same slot saved every source, it logs "slot done,
+skipped" and saves nothing. If a source failed, the next run in the slot fetches everything
+again. To save a snapshot anyway:
+```
+gh workflow run snapshot.yml -f force=true
+```
 
 Expected growth is about 420 kB a day (about 150 MB a year), measured from the gzipped
 solar wind files. It will be re-measured after the first week (`git count-objects -vH`).
@@ -92,16 +101,20 @@ as a dead-man's switch: it alerts when an expected ping doesn't arrive.
 
 - **What's checked.** The last steps of the workflow ping the check. A run whose fetch
   saved every source and whose commit was pushed sends a success ping. A run whose fetch
-  or push failed, or that was cancelled, pings `/fail`, which alerts at once.
-- **Period.** One success ping is expected every 12 hours (one per run), with 6 hours of
-  grace. A missed or late run alerts about 6 hours after it was due.
+  or push failed, or that was cancelled, pings `/fail`, which alerts at once. A run skipped
+  because its slot is done sends no ping, since it saved no new data.
+- **Period.** One success ping is expected every 12 hours (one per slot), with 6 hours of
+  grace, so the alert comes 18 hours after the last complete run.
+- **When a DOWN email arrives.** Run `gh workflow run snapshot.yml`. The solar wind files
+  reach back 24 hours, so there are about 6 hours left before data is lost.
 - **Who gets alerts.** Email to the owner of the healthchecks.io account, who is the repo
   owner.
 - **Ping URL.** Stored only in the repository secret `HEALTHCHECK_URL`, never committed.
   If the secret is missing, the ping step logs a warning and skips. A failed ping never
   fails the run.
 - **Testing the alert.** Run the workflow manually with `test_fail_ping` ticked: it saves
-  snapshots as usual but pings `/fail`. The next normal run brings the check back up.
+  snapshots even if the slot is done, but pings `/fail`. Then run it with `force` ticked to
+  bring the check back up, because a normal run in the same slot is skipped without a ping.
 
 ## Development
 ```
