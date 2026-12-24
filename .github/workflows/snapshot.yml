@@ -7,12 +7,22 @@ on:
     # 12-hour overlap absorbs a late run) and the forecast discussion is issued at
     # 00:30 and 12:30 UTC.
     - cron: "17 5,17 * * *"
+    # Backups, because GitHub sometimes drops or delays a scheduled run by hours (#10).
+    # The day has two 12-hour slots, 05:17-17:16 and 17:17-05:16 UTC. snapshot.py skips
+    # a run when its slot already has a complete one, so extra triggers are harmless.
+    - cron: "47 11 * * *"
+    - cron: "47 23 * * *"
   workflow_dispatch:
     inputs:
       # Lets a manual run test the healthchecks.io alert in minutes: snapshots are saved
-      # as usual, only the ping goes to /fail.
+      # even if the slot is done, only the ping goes to /fail. Run with force afterwards to
+      # bring the check back up.
       test_fail_ping:
         description: "Ping healthchecks.io /fail (to test the alert email)"
+        type: boolean
+        default: false
+      force:
+        description: "Save a snapshot even if this 12-hour slot is already done"
         type: boolean
         default: false
 
@@ -39,6 +49,11 @@ jobs:
       # Actions are pinned to full commit SHAs: this job can push to main, so the code
       # it runs must not change underneath it when a tag moves.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The newest commit on the branch. The default is the commit from when the run was
+          # triggered, so a run that queued behind another would read a manifest without
+          # that run's rows and save the same slot twice.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -48,11 +63,15 @@ jobs:
         id: fetch
         # A failed source still lets the commit step run; the last step fails the job.
         continue-on-error: true
-        run: python snapshot.py
+        env:
+          # test_fail_ping also forces: a skipped run sends no ping, so there would be
+          # nothing to test. Empty on scheduled runs, which have no inputs.
+          FORCE: ${{ (inputs.force || inputs.test_fail_ping) && '--force' || '' }}
+        run: python snapshot.py $FORCE
 
       - name: Commit snapshots and manifest
         id: commit
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.fetch.outputs.skipped != 'true' }}
         env:
           SUMMARY: ${{ steps.fetch.outputs.summary }}
           BRANCH: ${{ github.ref_name }}
@@ -75,9 +94,10 @@ jobs:
       # Dead-man's switch (#8): healthchecks.io emails if no success ping arrives within
       # 12 h + 6 h grace, which catches runs that never start. always(): a failed or
       # cancelled run still reports /fail. continue-on-error: a healthchecks.io outage
-      # must never fail an archive run.
+      # must never fail an archive run. A skipped run sends nothing: a success ping would
+      # restart the 18 h timer without any new data, and delay the alert for a real gap.
       - name: Ping healthchecks.io
-        if: always()
+        if: ${{ always() && steps.fetch.outputs.skipped != 'true' }}
         continue-on-error: true
         # curl's own worst case: 6 tries × 10 s plus 1+2+4+8+16 s backoff ≈ 90 s.
         timeout-minutes: 3

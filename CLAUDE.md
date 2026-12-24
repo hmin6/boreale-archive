@@ -6,7 +6,8 @@ sources, their retention, and the layout.
 
 ## Stack
 - `snapshot.py`: one Python script, standard library only
-- `.github/workflows/snapshot.yml`: runs it at 05:17 and 17:17 UTC and commits the results
+- `.github/workflows/snapshot.yml`: runs it at 05:17 and 17:17 UTC (backups 11:47 and
+  23:47) and commits the results; a run is skipped if its 12-hour slot is already done
 - healthchecks.io check "boreale-archive snapshot" (12 h period, 6 h grace) is the
   dead-man's switch; its ping URL is the repo secret `HEALTHCHECK_URL` (README "Monitoring")
 - Dev tools (pytest, ruff) pinned with uv in `uv.lock`; GitHub Actions pinned to commit SHAs

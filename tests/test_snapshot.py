@@ -175,6 +175,117 @@ def test_summary_is_written_for_the_workflow(tmp_path, monkeypatch):
     assert out.read_text(encoding="utf-8") == "summary=1/1\n"
 
 
+# --- slot guard ---------------------------------------------------------------
+
+SRC_A = Source("src-a", "https://example.invalid/slot-a.txt", "txt")
+SRC_B = Source("src-b", "https://example.invalid/slot-b.txt", "txt")
+BOTH_OK = {SRC_A.url: (200, b"a\n"), SRC_B.url: (200, b"b\n")}
+B_DOWN = {SRC_A.url: (200, b"a\n"), SRC_B.url: FetchError("HTTP 503", 503)}
+
+
+def utc(day, hour, minute, second=0):
+    return datetime(2026, 1, day, hour, minute, second, tzinfo=UTC)
+
+
+def run_at(root, when, responses=BOTH_OK, **kwargs):
+    return snapshot.run(root, [SRC_A, SRC_B], fake_fetch(responses), lambda: when, **kwargs)
+
+
+@pytest.mark.parametrize(
+    ("t", "start"),
+    [
+        (utc(2, 5, 17), utc(2, 5, 17)),
+        (utc(2, 17, 16, 59), utc(2, 5, 17)),
+        (utc(2, 17, 17), utc(2, 17, 17)),
+        (utc(2, 23, 59), utc(2, 17, 17)),
+        (utc(3, 0, 0), utc(2, 17, 17)),  # the evening slot continues past midnight
+        (utc(3, 5, 16, 59), utc(2, 17, 17)),
+        (utc(1, 3, 0), datetime(2025, 12, 31, 17, 17, tzinfo=UTC)),
+    ],
+)
+def test_slot_start(t, start):
+    assert snapshot.slot_start(t) == start
+
+
+def test_slot_start_converts_to_utc_and_rejects_naive():
+    plus5 = timezone(timedelta(hours=5))
+    assert snapshot.slot_start(datetime(2026, 1, 2, 10, 0, tzinfo=plus5)) == utc(1, 17, 17)
+    with pytest.raises(ValueError):
+        snapshot.slot_start(datetime(2026, 1, 2, 10, 0))
+
+
+def test_done_slot_is_skipped_without_fetching_or_writing(tmp_path, monkeypatch, capsys):
+    run_at(tmp_path, utc(2, 6, 0))
+    before = (tmp_path / "manifest.csv").read_bytes()
+    out = tmp_path / "github_output"
+    monkeypatch.setenv("GITHUB_OUTPUT", str(out))
+
+    # No responses: any fetch would be recorded as a failure and return 1.
+    assert run_at(tmp_path, utc(2, 12, 0), responses={}) == 0
+
+    assert (tmp_path / "manifest.csv").read_bytes() == before
+    assert "slot done, skipped" in capsys.readouterr().out
+    assert out.read_text(encoding="utf-8") == "skipped=true\n"
+
+
+def test_next_slot_runs_one_minute_later(tmp_path):
+    run_at(tmp_path, utc(2, 17, 16))
+    run_at(tmp_path, utc(2, 17, 17))
+    assert len(read_manifest(tmp_path)) == 4
+
+
+def test_evening_slot_is_still_done_after_midnight(tmp_path):
+    run_at(tmp_path, utc(2, 23, 0))
+    run_at(tmp_path, utc(3, 5, 16))
+    assert len(read_manifest(tmp_path)) == 2
+
+
+def test_partly_failed_run_does_not_fill_the_slot(tmp_path):
+    assert run_at(tmp_path, utc(2, 6, 0), responses=B_DOWN) == 1
+    assert run_at(tmp_path, utc(2, 7, 0)) == 0
+    assert len(read_manifest(tmp_path)) == 4  # it ran again
+    run_at(tmp_path, utc(2, 8, 0))
+    assert len(read_manifest(tmp_path)) == 4  # now the slot is done
+
+
+def test_two_partial_runs_do_not_add_up_to_a_done_slot(tmp_path):
+    a_down = {SRC_A.url: FetchError("HTTP 503", 503), SRC_B.url: (200, b"b\n")}
+    run_at(tmp_path, utc(2, 6, 0), responses=B_DOWN)
+    run_at(tmp_path, utc(2, 7, 0), responses=a_down)
+    rows = snapshot.read_manifest(tmp_path)
+    assert not snapshot.slot_done(rows, [SRC_A, SRC_B], utc(2, 8, 0))
+
+
+def test_a_source_added_since_the_last_run_means_the_slot_is_not_done(tmp_path):
+    run_at(tmp_path, utc(2, 6, 0))
+    rows = snapshot.read_manifest(tmp_path)
+    assert not snapshot.slot_done(rows, [SRC_A, SRC_B, TEXT], utc(2, 7, 0))
+
+
+def test_a_run_belongs_to_the_slot_it_started_in(tmp_path):
+    # The first source is fetched at 17:16:59 and the second at 17:17:01.
+    rows = [
+        snapshot.manifest_row(SRC_A, utc(2, 17, 16, 59), status=200, body=b"a"),
+        snapshot.manifest_row(SRC_B, utc(2, 17, 17, 1), status=200, body=b"b"),
+    ]
+    assert snapshot.slot_done(rows, [SRC_A, SRC_B], utc(2, 17, 16, 59))
+    assert not snapshot.slot_done(rows, [SRC_A, SRC_B], utc(2, 17, 18))
+
+
+def test_force_runs_in_a_done_slot(tmp_path):
+    run_at(tmp_path, utc(2, 6, 0))
+    assert run_at(tmp_path, utc(2, 7, 0), force=True) == 0
+    assert len(read_manifest(tmp_path)) == 4
+
+
+@pytest.mark.parametrize(("argv", "force"), [([], False), (["--force"], True)])
+def test_force_flag_reaches_run(monkeypatch, argv, force):
+    seen = {}
+    monkeypatch.setattr(snapshot, "run", lambda root, *, force: seen.update(force=force) or 0)
+    assert snapshot.main(argv) == 0
+    assert seen == {"force": force}
+
+
 # --- fetch retries -----------------------------------------------------------
 
 

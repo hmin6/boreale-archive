@@ -5,7 +5,11 @@ snapshots/<source>/<YYYY>/<MM>/<YYYY-MM-DD>T<HHMM>Z.<ext>, and appends one row p
 source to manifest.csv. One failing source never stops the others: its failure is
 recorded in the manifest and the script exits 1 at the end.
 
-Usage: python snapshot.py [--root DIR]
+The day has two 12-hour slots, starting at 05:17 and 17:17 UTC. If a run in the current
+slot already saved every source, the script does nothing, so extra triggers are harmless.
+--force saves a snapshot anyway.
+
+Usage: python snapshot.py [--root DIR] [--force]
 
 Standard library only, so the scheduled workflow needs nothing but Python.
 """
@@ -24,7 +28,8 @@ import urllib.error
 import urllib.request
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
+from datetime import time as clock
 from pathlib import Path
 
 USER_AGENT = "boreale-archive (+https://github.com/hmin6/boreale-archive)"
@@ -66,6 +71,11 @@ SOURCES: tuple[Source, ...] = (
         "json",
     ),
 )
+
+# Two slots a day: 05:17-17:16 and 17:17-05:16 UTC. If every slot gets a run, two runs
+# are always less than 24 hours apart, which is how long the solar wind files reach back.
+FIRST_SLOT = clock(5, 17)
+SLOT_LENGTH = timedelta(hours=12)
 
 MANIFEST_NAME = "manifest.csv"
 MANIFEST_FIELDS = (
@@ -203,6 +213,64 @@ def append_manifest(root: Path, rows: Iterable[dict[str, str]]) -> None:
         writer.writerows(rows)
 
 
+def read_manifest(root: Path) -> list[dict[str, str]]:
+    path = root / MANIFEST_NAME
+    if not path.exists():
+        return []
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def slot_start(t: datetime) -> datetime:
+    """Start of the 12-hour slot that contains t: 05:17 or 17:17 UTC."""
+    if t.tzinfo is None:
+        raise ValueError("t must be timezone-aware")
+    t = t.astimezone(UTC)
+    morning = datetime.combine(t.date(), FIRST_SLOT, tzinfo=UTC)
+    # Whole slots since this morning's. Before 05:17 this is -1 (// rounds down, not
+    # towards zero), which gives yesterday's 17:17 slot.
+    return morning + (t - morning) // SLOT_LENGTH * SLOT_LENGTH
+
+
+def split_runs(rows: Iterable[dict[str, str]]) -> list[list[dict[str, str]]]:
+    """Group manifest rows into runs.
+
+    The manifest has no run id, and the rows of one run can have different times. But
+    each run writes one row per source, so a source seen again means a new run began.
+    """
+    runs: list[list[dict[str, str]]] = []
+    seen: set[str] = set()
+    for row in rows:
+        if not runs or row["source"] in seen:
+            runs.append([])
+            seen = set()
+        runs[-1].append(row)
+        seen.add(row["source"])
+    return runs
+
+
+def slot_done(rows: Iterable[dict[str, str]], sources: Iterable[Source], now: datetime) -> bool:
+    """True if a single run in the current slot saved every source.
+
+    This compares slots, not ages. With "skip if the last success is under N hours old",
+    a late run could cause the next on-time run to be skipped.
+    """
+    wanted = {s.name for s in sources}
+    for run_rows in split_runs(rows):
+        started = datetime.fromisoformat(run_rows[0]["fetched_at_utc"])
+        saved = {r["source"] for r in run_rows if not r["error"]}
+        if slot_start(started) == slot_start(now) and wanted <= saved:
+            return True
+    return False
+
+
+def write_output(line: str) -> None:
+    """Pass a value to later workflow steps. Does nothing outside GitHub Actions."""
+    if github_output := os.environ.get("GITHUB_OUTPUT"):
+        with open(github_output, "a", encoding="utf-8") as f:
+            f.write(f"{line}\n")
+
+
 def utc_now() -> datetime:
     return datetime.now(UTC)
 
@@ -212,7 +280,16 @@ def run(
     sources: Iterable[Source] = SOURCES,
     fetch_fn: Callable[[str], tuple[int, bytes]] = fetch,
     now_fn: Callable[[], datetime] = utc_now,
+    *,
+    force: bool = False,
 ) -> int:
+    sources = tuple(sources)  # used twice below, so an iterator would run out
+    if not force and slot_done(read_manifest(root), sources, now_fn()):
+        print("slot done, skipped")
+        # The workflow uses this to skip its commit and ping steps.
+        write_output("skipped=true")
+        return 0
+
     rows = [save_source(s, root, fetch_fn, now_fn) for s in sources]
     append_manifest(root, rows)
 
@@ -223,9 +300,7 @@ def run(
     print(f"{ok}/{len(rows)} sources saved")
 
     # The workflow uses this in its commit message.
-    if github_output := os.environ.get("GITHUB_OUTPUT"):
-        with open(github_output, "a", encoding="utf-8") as f:
-            f.write(f"summary={ok}/{len(rows)}\n")
+    write_output(f"summary={ok}/{len(rows)}")
 
     return 0 if ok == len(rows) else 1
 
@@ -233,8 +308,11 @@ def run(
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--root", type=Path, default=Path("."), help="repo root (default: .)")
+    parser.add_argument(
+        "--force", action="store_true", help="save even if this 12-hour slot is already done"
+    )
     args = parser.parse_args(argv)
-    return run(args.root)
+    return run(args.root, force=args.force)
 
 
 if __name__ == "__main__":
