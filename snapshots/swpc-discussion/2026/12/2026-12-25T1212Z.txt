@@ -1,0 +1,77 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 25 0030 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels, with one C1.5 flare at 24/1108 UTC
+from newly numbered Region 4597 (S09E63, Hax/alpha). Region 4593
+(S15W62, Hrx/alpha), the only other numbered active region, remained
+relatively stable and quiet. Multiple CMEs were observed during the
+period with all appearing to have originated on the farside of the Sun
+or just beyond the limbs. The vast majority of these were east or
+northeastward in origin. The most impressive of these events was a full
+halo CME that was first seen in SOLAR-1 CCOR-2 coronagraph imagery at
+approximately 24/0445 UTC. This event was accompanied by a type II radio
+sweep with an estimated shock speed of 1,377 km/s, but again, was nearly
+directly away from Earth. No Earth-directed CMEs were observed during
+the period.
+
+.Forecast...
+Solar activity is expected to remain at low levels through 26 Dec.
+Recent CME activity from the east/northeast limb, along with bright
+reflection indications in GONG farside magnetic maps, suggest a
+possibility of new active regions returning to the solar disk on 27 Dec.
+The current forecast reflects a slight chance, or possibly higher, for
+an M-class flare event on day three (27 Dec) in response.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 2,560 pfu at 24/1900 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to remain at or
+continue to reach high levels through 27 Dec. The greater than 10 MeV
+proton flux is expected to remain at background levels through 27 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was indicative of a positive polarity coronal
+hole high speed stream (CH HSS) regime. Total field decreased over the
+period from 10-15 nT to 5-6 nT at the close. The Bz component of the
+field underwent frequenct southward deflections reaching minimums of -10
+to -15 nT in the early portions of the period, but became more mild only
+reaching -5 to -10 nT as the UTC-day progressed. Solar wind speeds
+gradually increased from about 500 km/s to 580 km/s during the early
+hours of the UTC-day before increasing more dramatically as speeds
+intermittently reached tops of ~680 km/s.
+
+.Forecast...
+An enhanced solar wind environment under a positive polarity CH HSS
+regime is anticipated to continue through 25 Dec before beginning to
+gradually lose its influences over the course of 26 Dec. There is a
+chance for a high latitude CME eruption from 23 Dec to provide an
+additional disturbance on 27 Dec. However, confidence in this outcome is
+low as modeling of the event was troublesome at best due to a lack of
+STEREO-A coronagraph imagery in conjunction with farside CMEs degrading
+and cluttering the field of view at the time.
+
+Geospace
+
+.24 hr Summary...
+Geomagnetic field activity reached G1 (Minor) to G2 (Moderate)
+geomagnetic storm levels.
+
+.Forecast...
+Early G1 (Minor) geomagnetic storm periods are likely on 25 Dec as CH
+HSS effects continue. Quiet to unsettled levels are then expected on 26
+Dec with a chance for isolated active periods as CH HSS effects
+gradually diminish. Active conditions are possible again om 27 Dec due
+to the aforementioned 23 Dec CME event if it were indeed Earth directed.
+Otherwise, unsettled periods are possible early in the 27 Dec UTC-day
+with quiet conditions prevailing by its close.
