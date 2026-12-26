@@ -1,0 +1,59 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 26 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity reached low levels. Region 4597 (S09E45, Hax/alpha)
+produced a C1.7 flare at 26/1054 UTC; the largest of the period. New
+Region 4599 (S05E63, Cso/beta) produced a C1.2 flare at 26/0845 UTC, and
+new Regions 4598 (N17E25, Bxo/beta) and 4600 (N07E79, Hsx/alpha) were
+also numbered this period, but were otherwise unremarkable. No
+Earth-directed CMEs were identified in available coronagraph imagery.
+
+.Forecast...
+Solar activity is expected to be at very low levels with a chance for
+C-class flare activity on 26-28 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 3,183 pfu at 26/1120 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+26-28 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 28 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was indicative of waning positive polarity CH
+HSS influences. Total magnetic field (Bt) was at or below 5 nT, and no
+significant periods of southward Bz were observed. Solar wind speeds
+gradually decreased from a high of around 625 km/s early in the period
+to around 430 km/s by the end of the period. The phi angle became
+variable after ~26/0030 UTC.
+
+.Forecast...
+Positive polarity CH HSS influences are expected to gradually subside
+over 26 Dec. On 27 Dec, there is a chance to see some flanking
+influences from the 23 Dec CME, however, confidence in this outcome is
+low. Weakly enhanced solar wind conditions are likely on 28 Dec as a
+small positive polarity CH HSS moves into geoeffective position.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet to unsettled levels under waning
+positive polarity CH HSS influences.
+
+.Forecast...
+The geomagnetic field is likely to be at quiet to unsettled levels on 26
+Dec as positive polarity CH HSS influences subside. Active conditions
+are likely on 27 Dec due to the potential for flanking influences from
+the aforementioned 23 Dec CME. Quiet to unsettled levels are likely on
+28 Dec due to a small positive polarity CH HSS.
