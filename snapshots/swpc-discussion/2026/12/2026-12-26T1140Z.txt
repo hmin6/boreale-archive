@@ -1,0 +1,62 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 26 0030 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at very low levels. Region 4597 (S08E51, Hax/alpha)
+was the largest region on the visible disk but only produced B-class
+activity and little changes was observed in its spots over the past 24
+hours.
+
+No Earth-directed CMEs were identified in available coronagraph imagery.
+
+.Forecast...
+Solar activity is expected to remain at very low levels through 26 Dec.
+Recent CME activity from the east/northeast limb, along with bright
+reflection indications in GONG farside magnetic maps, suggest a
+possibility of new active regions returning to the solar disk on 27 Dec.
+The current forecast reflects a slight chance, for an M-class flare
+event over days two and three (27-27 Dec) in response.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 3,050 pfu at 25/1750 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to continue to reach
+high levels through 28 Dec. The greater than 10 MeV proton flux is
+expected to remain at background levels through 27 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was indicative of a positive polarity coronal
+hole high speed stream (CH HSS) regime. Total magnetic field (Bt) was at
+or below 6 nT. No significant periods of Bz south were observed. Solar
+wind speeds ranged from 548 km/s to 686 km/s. The phi angle was
+predominantly positive (away from the Sun).
+
+.Forecast...
+An enhanced solar wind environment under a positive polarity CH HSS
+regime is expected to gradually wane over 26 Dec. There is a chance for
+a high latitude CME eruption from 23 Dec to provide an additional
+disturbance on 27 Dec. However, confidence in this outcome is low due to
+difficulties analyzing CME parameters from available coronagraph
+imagery.
+
+Geospace
+
+.24 hr Summary...
+Geomagnetic field activity was at quiet to unsettled levels.
+
+.Forecast...
+Unsettled conditions are likely on over 26 Dec as CH HSS effects wane.
+Active conditions are likely on 27 Dec due to the aforementioned 23 Dec
+CME event potentially affecting Earths near-space environment.
+Unsettled periods are possible early on 29 Dec, with quiet conditions
+expected by the end of the UT day.
