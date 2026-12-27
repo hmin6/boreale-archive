@@ -1,0 +1,55 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 27 0030 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels. Region 4597 (S09E37, Hax/alpha)
+produced a C1.7 flare at 26/1054 UTC; the largest of the period. Minor
+changes were observed in Region 4599 (S05E51, Cso/beta) and Regions 4598
+(N18E18, Bxo/beta). Region 4600 (N07E74, Hsx/alpha) was stable. No
+Earth-directed CMEs were identified in available coronagraph imagery.
+
+.Forecast...
+Solar activity is expected to be at low levels with C-class flare
+activity likely on 27-29 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 7,434 pfu at 26/1605 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+27-29 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 29 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was indicative of waning positive polarity CH
+HSS influences. Total magnetic field (Bt) was at or below 6 nT, and no
+significant periods of southward Bz were observed. Solar wind speeds
+gradually decreased from a ~550 km/s early in the period to ~405 km/s by
+the end of the period. The phi angle was mostly positive.
+
+.Forecast...
+Over 27 Dec, there is a chance to see some flanking influences from the
+23 Dec CME, however, confidence in this outcome is low. Weakly enhanced
+solar wind conditions are likely on 28 Dec due to anticipated influence
+from a small positive polarity coronal hole. Nominal conditions are
+expected on 29 Dec.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was at quiet.
+
+.Forecast...
+Active conditions are likely on 27 Dec due to the potential for flanking
+influences from the aforementioned 23 Dec CME. Quiet to unsettled levels
+are likely on 28 Dec due to a small positive polarity CH HSS. Quiet
+conditions are expected on 29 Dec.
