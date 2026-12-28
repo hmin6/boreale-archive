@@ -1,0 +1,50 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 28 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels. Multiple low-level C-class flares were
+observed from an unnumbered area of plage near N18E70. Region 4597
+(S10E18, Cao/beta) exhibited minor growth while only minor changes were
+observed in the remaining four numbered spotted regions on the visible
+disk. No Earth-directed CMEs were identified in available coronagraph
+imagery.
+
+.Forecast...
+Solar activity is likely to be at low levels with C-class flare activity
+over 28-30 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 4,492 pfu at 27/1530 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+28-30 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 30 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was at nominal levels. Total magnetic field
+(Bt) was at or below 7 nT, and no significant periods of southward Bz
+were observed. Solar wind speeds were between 375-440 km/s. The phi
+angle was predominantly positive.
+
+.Forecast...
+Solar wind parameters are expected to persists at nominal levels over
+28-30 Dec.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was quiet.
+
+.Forecast...
+The geomagnetic field is likely to be at mostly quiet levels over 28-30
+Dec.
