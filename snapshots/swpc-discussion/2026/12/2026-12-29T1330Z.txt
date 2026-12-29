@@ -1,0 +1,54 @@
+:Product: Forecast Discussion
+:Issued: 2026 Dec 29 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity was at low levels. Majority of the B- and C-class flares
+observed in the past 24h were from a newly numbered Region 4602 (N19E63,
+Bxo/beta). Region 4597 (S10E10, Dai/beta-gamma) continued to grow while
+the remaining regions were stable or decaying. There are 6 spotted
+regions on the visible disk. No Earth-directed CMEs were identified in
+available coronagraph imagery.
+
+.Forecast...
+Solar activity is likely to be at low levels with a slight chance for
+M-class flares over 29-31 Dec.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux peak level of 15,268 pfu at 28/1715Z. The greater than 10 MeV
+proton flux remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+29-31 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 31 Dec.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was at nominal levels. Total magnetic field
+(Bt) was around 5 nT, and no significant periods of southward Bz were
+observed. Solar wind speeds were at 400 km/s levels. The phi angle was
+mostly positive until about 28/1800 UTC, when sector crossings were
+detected and the negative sector became predominant.
+
+.Forecast...
+Solar wind parameters are expected to persists at nominal levels over
+29-30 Dec, with weak disturbances possible on 31 Dec, when the onset of
+a negative polarity coronal hole high speed stream is anticipated to
+become geoeffective.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field was quiet in the past 24h, with an isolated period
+of unsettled levels between 28/1500-1800 UTC.
+
+.Forecast...
+The geomagnetic field is expected to be at G1 (Minor) storm levels on 29
+Dec. Unsettled to active levels are expected on 30-31 Dec.
