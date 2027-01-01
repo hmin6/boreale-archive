@@ -1,0 +1,57 @@
+:Product: Forecast Discussion
+:Issued: 2027 Jan 01 1230 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity continued at low levels. New Region 4605 (N05E76,
+Hax/alpha) produced the majority of the C-class flare activity observed
+this period, the largest being a C4.6 at 01/1012 UTC. The remaining six
+active regions with sunspots were either stable or in decay. No
+Earth-directed CMEs were observed in available coronagraph imagery.
+
+.Forecast...
+Solar activity is likely to reach low levels with C-class flare activity
+through 03 Jan.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 5,431 pfu at 31/1610 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+01-03 Jan. The greater than 10 MeV proton flux is expected to remain at
+background levels through 03 Jan.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was enhanced this period with continued
+negative polarity CH HSS influences. Total magnetic field (Bt) remained
+at or below 7 nT, and the Bz component ranged between +/-5 nT. Solar
+wind speeds decreased from a peak of around 728 km/s at 31/2131 UTC to a
+low of around 550 km/s.
+
+.Forecast...
+Solar wind parameters are expected to remain enhanced with -CH HSS
+influences through 03 Jan, with additional weak enhancements possible on
+01 and 03 Jan due to possible glancing blow effects from the 29 and 30
+Dec CMEs.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field reached active levels in response to continued -CH
+HSS influences.
+
+.Forecast...
+Geomagnetic field activity is likely to reach G1 (Minor) storm levels on
+01 Jan due to continued -CH HSS influences, and the possible glancing
+blow arrival of a CME from 29 Dec. Quiet to unsettled levels are likely
+on 02 Jan with continued -CH HSS influences. Quiet to unsettled levels
+are likely again on 03 Jan with continued -CH HSS influences, and the
+possible glancing blow arrival of a CME from 30 Dec.
