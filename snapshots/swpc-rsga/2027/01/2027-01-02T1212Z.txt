@@ -1,0 +1,50 @@
+:Product: Report of Solar-Geophysical Activity
+:Issued: 2027 Jan 01 2200 UTC
+# Prepared jointly by the U.S. Dept. of Commerce, NOAA,
+# Space Weather Prediction Center and the U.S. Air Force.
+#
+Joint USAF/NOAA Solar Geophysical Activity Report and Forecast
+SDF Number 1 Issued at 2200Z on 01 Jan 2027
+
+IA.  Analysis of Solar Active Regions and Activity from 31/2100Z to
+01/2100Z: Solar activity has been at low levels for the past 24 hours.
+There are currently 6 numbered sunspot regions on the disk.
+IB.  Solar Activity Forecast: Solar activity is expected to be low with
+a slight chance for an M-class flare on days one, two, and three (02
+Jan, 03 Jan, 04 Jan).
+
+IIA.  Geophysical Activity Summary 31/2100Z to 01/2100Z: The geomagnetic
+field has been at quiet to active levels for the past 24 hours. Solar
+wind speed reached a peak of 728 km/s at 31/2131Z. Total IMF reached 6
+nT at 31/2311Z. The maximum southward component of Bz reached -5 nT at
+31/2250Z. Electrons greater than 2 MeV at geosynchronous orbit reached a
+peak level of 5940 pfu at 01/1440Z.
+IIB.  Geophysical Activity Forecast: The geomagnetic field is expected
+to be at quiet to unsettled levels on days one, two, and three (02 Jan,
+03 Jan, 04 Jan).
+
+III.  Event probabilities 02 Jan-04 Jan
+Class M    10/10/10
+Class X    01/01/01
+Proton     01/01/01
+PCAF       green
+
+IV.  Penticton 10.7 cm Flux
+Observed           01 Jan 112
+Predicted   02 Jan-04 Jan 115/115/115
+90 Day Mean        01 Jan 108
+
+V.  Geomagnetic A Indices
+Observed Afr/Ap 31 Dec  012/016
+Estimated Afr/Ap 01 Jan  013/015
+Predicted Afr/Ap 02 Jan-04 Jan  010/010-009/008-009/008
+
+VI.  Geomagnetic Activity Probabilities 02 Jan-04 Jan
+A.  Middle Latitudes
+Active                15/15/15
+Minor Storm           05/05/05
+Major-severe storm    01/01/01
+B.  High Latitudes
+Active                15/15/15
+Minor Storm           25/25/25
+Major-severe storm    25/25/25

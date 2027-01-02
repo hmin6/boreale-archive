@@ -1,0 +1,60 @@
+:Product: Forecast Discussion
+:Issued: 2027 Jan 02 0030 UTC
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
+#
+Solar Activity
+
+.24 hr Summary...
+Solar activity continued at low levels. Region 4605 (N05E69, Dai/Beta)
+produced the majority of the C-class flare activity observed this
+period, the largest from this region being a C6.0 at 01/1630 UTC.
+However, the largest of the period, a C8.5/Sf flare that peaked at
+01/2330 UTC, originated from an area of enhanced flux just north of
+Region 4602 (N12E09, Bxo/beta). This event was accompanied by an
+approximately 839 km/s Type II radio sweep. Growth was observed in the
+trailer spots of Region 4605 over the past 24 hours. The remaining
+active regions were either mostly stable or in decay.
+
+No Earth-directed CMEs were identified in available coronagraph imagery.
+
+.Forecast...
+Solar activity is expected to reach low levels, with a slight chance for
+moderate level activity (R1-R2/Minor-Moderate) over 02-04 Jan.
+
+Energetic Particle
+
+.24 hr Summary...
+The greater than 2 MeV electron flux reached high levels with a peak
+flux of 5,940 pfu at 01/1440 UTC. The greater than 10 MeV proton flux
+remained at background levels.
+
+.Forecast...
+The greater than 2 MeV electron flux is expected to reach high levels on
+02-04 Jan. The greater than 10 MeV proton flux is expected to remain at
+background levels through 04 Jan.
+
+Solar Wind
+
+.24 hr Summary...
+The solar wind environment was enhanced this period with continued
+negative polarity CH HSS influences. Total magnetic field (Bt) remained
+at or below 6 nT, and the Bz component ranged between +/-5 nT. Solar
+wind speeds steadily decreased from a peak of around 700 km/s at the
+beginning of the UT day to ~535 km/s by the days end.
+
+.Forecast...
+Solar wind parameters are expected to remain enhanced under -CH HSS
+influences through 04 Jan, with additional weak enhancements possible on
+02-03 Jan due to a potential glancing blow from the 29 and 30 Dec CMEs.
+
+Geospace
+
+.24 hr Summary...
+The geomagnetic field reached active levels in response to continued -CH
+HSS influences.
+
+.Forecast...
+Geomagnetic field activity is expected to reach unsettled to active
+levels early on 02 Jan under continued -CH HSS influences. Quiet to
+unsettled levels are likely again on 03-04 Jan with persistent -CH HSS
+influences, and the possible glancing blow arrival of a CME from 30 Dec.
